@@ -2,7 +2,7 @@ numpy<2
 pandas>=2.0
 ipython
 scipy==1.11.4
-matplotlib>3.7.4
+matplotlib>=3.11.1
 beautifulsoup4
 emoji
 ipython
