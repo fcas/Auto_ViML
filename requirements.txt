@@ -14,7 +14,7 @@ nltk
 regex
 xgboost>=0.82,<=1.7.6
 vaderSentiment
-imbalanced-learn>=0.10.1
+imbalanced-learn>=0.14.2
 shap>=0.36.0
 scikit-learn>=0.24,<=1.5.2
 lightgbm>=3.0.0
